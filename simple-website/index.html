@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tienda - Heimurinn</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">Heimurinn — Tienda de Ropa</h1>
+      <div class="header-controls">
+        <label for="lang-select" class="visually-hidden">Idioma</label>
+        <select id="lang-select" aria-label="Seleccionar idioma">
+          <option value="is">Íslenska</option>
+          <option value="en">English</option>
+          <option value="es">Español</option>
+          <option value="vi">Tiếng Việt</option>
+          <option value="uk">Українська</option>
+          <option value="fa">فارسی</option>
+          <option value="ru">Русский</option>
+          <option value="th">ไทย</option>
+          <option value="ar">العربية</option>
+        </select>
+        <div class="cart"><span data-i18n="cart_label">Carrito</span>: <span id="cart-count">0</span></div>
+        <button id="edit-site" class="edit-toggle">Editar sitio</button>
+        <button id="save-site" class="edit-toggle hide">Guardar</button>
+        <button id="cancel-edit" class="edit-toggle hide">Cancelar</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="cover-content">
+        <h1>Heimurinn — Colección mundial</h1>
+        <p>Descubre ropa auténtica de todo el mundo. Explora, personaliza y compra tus piezas favoritas.</p>
+        <div><button id="cta-view">Ver colección</button></div>
+      </div>
+      <!-- Inline SVG will be loaded here so it can be edited in-place -->
+      <div id="svg-container" aria-label="Hero visual" role="img"></div>
+      <div id="svg-editor-controls" class="hide" aria-hidden="true"></div>
+    </section>
+
+    <div class="controls">
+      <label for="country-filter">Filtrar por país:</label>
+      <select id="country-filter">
+        <option value="all">Todos los países</option>
+      </select>
+    </div>
+
+    <section id="products" class="grid">
+      <!-- Productos renderizados por JavaScript -->
+    </section>
+
+    <section class="cart-panel" aria-live="polite">
+      <h3>Carrito</h3>
+      <ul id="cart-items"></ul>
+      <div class="cart-actions">
+        <button id="clear-cart">Vaciar carrito</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">&copy; 2025 Heimurinn</div>
+  </footer>
+
+  <script src="scripts/main.js"></script>
+</body>
+</html>
+<!-- Removed duplicate HTML document that was accidentally appended -->

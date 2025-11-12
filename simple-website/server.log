@@ -1,0 +1,547 @@
+nohup: ignoring input
+127.0.0.1 - - [11/Nov/2025 20:54:29] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 20:54:29] "GET /scripts/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 20:54:29] "GET /styles/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 20:54:49] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 20:54:49] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 20:55:47] "HEAD / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 21:06:09] "HEAD / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 21:35:41] "HEAD /assets/product1.png HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 21:40:04] "HEAD / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 21:40:39] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 21:40:39] "GET /styles/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 21:40:39] "GET /scripts/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 21:40:39] "GET /assets/website.svg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 21:40:39] "GET /assets/product2.png HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 21:40:39] "GET /assets/product3.png HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 21:40:39] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:40:39] "GET /assets/product9.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:40:39] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:40:39] "GET /assets/product11.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:40:39] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:40:39] "GET /assets/product20.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:40:39] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:40:39] "GET /assets/product18.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:40:39] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:40:39] "GET /assets/product12.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:40:40] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:40:40] "GET /assets/product13.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:40:40] "GET /assets/product4.png HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 21:40:40] "GET /assets/product7.png HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 21:40:40] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:40:40] "GET /assets/product16.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:40:40] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:40:40] "GET /assets/product10.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:40:40] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:40:40] "GET /assets/product19.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:40:40] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:40:40] "GET /assets/product15.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:40:40] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:40:40] "GET /assets/product17.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:40:40] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:40:40] "GET /assets/product14.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:40:40] "GET /assets/product1.png HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 21:40:40] "GET /assets/product5.png HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 21:40:40] "GET /assets/product6.png HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 21:40:40] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:40:40] "GET /assets/product8.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:59:27] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 21:59:27] "GET /scripts/main.js HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 21:59:27] "GET /styles/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 21:59:28] "GET /assets/product3.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 21:59:28] "GET /assets/product6.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 21:59:28] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:59:28] "GET /assets/product8.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:59:28] "GET /assets/product7.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 21:59:28] "GET /assets/product2.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 21:59:28] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:59:28] "GET /assets/product9.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:59:28] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:59:28] "GET /assets/product11.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:59:28] "GET /assets/website.svg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 21:59:28] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:59:28] "GET /assets/product16.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:59:28] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:59:28] "GET /assets/product15.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:59:28] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:59:28] "GET /assets/product18.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:59:28] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:59:28] "GET /assets/product17.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:59:28] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:59:28] "GET /assets/product12.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:59:28] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:59:28] "GET /assets/product20.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:59:28] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:59:28] "GET /assets/product10.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:59:28] "GET /assets/product1.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 21:59:28] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:59:28] "GET /assets/product19.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:59:28] "GET /assets/product4.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 21:59:28] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:59:28] "GET /assets/product13.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 21:59:28] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 21:59:28] "GET /assets/product5.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 21:59:28] "GET /assets/product14.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:22:49] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 22:22:49] "GET /styles/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 22:22:49] "GET /scripts/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 22:22:49] "GET /assets/website.svg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 22:22:49] "GET /assets/product7.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:22:49] "GET /assets/product6.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:22:49] "GET /assets/product5.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:22:49] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:22:49] "GET /assets/product8.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:22:49] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:22:49] "GET /assets/product9.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:22:49] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:22:49] "GET /assets/product14.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:22:49] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:22:49] "GET /assets/product16.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:22:49] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:22:49] "GET /assets/product17.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:22:49] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:22:49] "GET /assets/product15.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:22:49] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:22:49] "GET /assets/product18.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:22:50] "GET /assets/product1.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:22:50] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:22:50] "GET /assets/product19.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:22:50] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:22:50] "GET /assets/product10.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:22:50] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:22:50] "GET /assets/product13.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:22:50] "GET /assets/product2.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:22:50] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:22:50] "GET /assets/product20.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:22:50] "GET /assets/product4.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:22:50] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:22:50] "GET /assets/product11.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:22:50] "GET /assets/product3.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:22:50] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:22:50] "GET /assets/product12.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:22:52] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:22:52] "GET /Sin%20t%C3%ADtulo.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:23:10] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 22:23:10] "GET /scripts/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 22:23:10] "GET /styles/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 22:23:10] "GET /assets/product2.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:23:10] "GET /assets/product3.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:23:10] "GET /assets/product7.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:23:10] "GET /assets/product1.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:23:10] "GET /assets/product5.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:23:10] "GET /assets/product6.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:23:10] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:23:10] "GET /assets/product8.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:23:10] "GET /assets/product4.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:23:10] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:23:10] "GET /assets/product11.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:23:10] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:23:10] "GET /assets/product12.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:23:10] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:23:10] "GET /assets/product9.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:23:10] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:23:10] "GET /assets/product14.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:23:10] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:23:10] "GET /assets/product10.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:23:10] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:23:10] "GET /assets/product13.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:23:10] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:23:10] "GET /assets/product16.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:23:10] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:23:10] "GET /assets/product20.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:23:10] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:23:10] "GET /assets/product18.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:23:10] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:23:10] "GET /assets/product17.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:23:10] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:23:10] "GET /assets/product15.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:23:10] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:23:10] "GET /assets/product19.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:23:14] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:23:14] "GET /Sin%20t%C3%ADtulo.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:24:40] "GET / HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:24:40] "GET /styles/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:24:40] "GET /scripts/main.js HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:24:40] "GET /assets/website.svg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:24:40] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:24:40] "GET /assets/product16.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:24:40] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:24:40] "GET /assets/product15.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:24:40] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:24:40] "GET /assets/product14.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:24:40] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:24:40] "GET /assets/product11.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:24:40] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:24:40] "GET /assets/product10.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:24:40] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:24:40] "GET /assets/product13.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:24:40] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:24:40] "GET /assets/product9.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:24:40] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:24:40] "GET /assets/product19.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:24:40] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:24:40] "GET /assets/product20.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:24:40] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:24:40] "GET /assets/product18.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:24:40] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:24:40] "GET /assets/product12.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:24:40] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:24:40] "GET /assets/product17.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:24:40] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:24:40] "GET /assets/product8.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:24:43] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:24:43] "GET /Sin%20t%C3%ADtulo.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:27:33] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 22:27:33] "GET /styles/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:27:34] "GET /scripts/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 22:27:34] "GET /assets/website.svg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:27:34] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:27:34] "GET /assets/product14.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:27:34] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:27:34] "GET /assets/product12.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:27:34] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:27:34] "GET /assets/product13.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:27:34] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:27:34] "GET /assets/product16.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:27:34] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:27:34] "GET /assets/product15.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:27:34] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:27:34] "GET /assets/product8.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:27:34] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:27:34] "GET /assets/product17.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:27:34] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:27:34] "GET /assets/product19.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:27:34] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:27:34] "GET /assets/product10.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:27:34] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:27:34] "GET /assets/product20.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:27:34] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:27:34] "GET /assets/product11.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:27:34] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:27:34] "GET /assets/product9.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:27:34] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:27:34] "GET /assets/product18.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:27:36] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:27:36] "GET /Sin%20t%C3%ADtulo.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:30:18] "GET /styles/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET /styles/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET /scripts/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET /assets/website.svg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET /assets/product2.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET /assets/product3.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET /assets/product6.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET /assets/product8.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET /assets/product9.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET /assets/product7.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET /assets/product12.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET /assets/product18.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET /assets/product16.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET /assets/product20.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET /assets/product11.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET /assets/product17.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET /assets/product15.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET /assets/product14.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET /assets/product13.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET /assets/product5.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET /assets/product1.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET /assets/product19.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET /assets/product10.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:17] "GET /assets/product4.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:54:21] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:21] "GET /Sin%20t%C3%ADtulo.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:29] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 22:54:29] "GET /styles/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:54:29] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:29] "GET /assets/product11.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:29] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:29] "GET /assets/product10.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:29] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:29] "GET /assets/product12.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:29] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:29] "GET /assets/product9.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:29] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:29] "GET /assets/product8.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:29] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:29] "GET /assets/product13.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:29] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:29] "GET /assets/product14.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:29] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:29] "GET /assets/product20.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:29] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:29] "GET /assets/product15.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:29] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:29] "GET /assets/product19.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:29] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:29] "GET /assets/product18.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:29] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:29] "GET /assets/product16.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:29] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:29] "GET /assets/product17.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:54:52] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:54:52] "GET /Sin%20t%C3%ADtulo.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:55:45] "GET / HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:55:46] "GET /styles/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 22:55:46] "GET /scripts/main.js HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 22:55:46] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:55:46] "GET /assets/product9.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:55:46] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:55:46] "GET /assets/product8.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:55:46] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:55:46] "GET /assets/product10.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:55:46] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:55:46] "GET /assets/product11.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:55:46] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:55:46] "GET /assets/product18.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:55:46] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:55:46] "GET /assets/product12.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:55:46] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:55:46] "GET /assets/product19.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:55:46] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:55:46] "GET /assets/product14.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:55:46] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:55:46] "GET /assets/product13.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:55:46] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:55:46] "GET /assets/product16.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:55:46] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:55:46] "GET /assets/product17.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:55:46] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:55:46] "GET /assets/product20.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 22:55:46] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 22:55:46] "GET /assets/product15.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:07:02] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 23:07:02] "GET /scripts/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 23:07:02] "GET /styles/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/product2.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/image%20copy.png HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/image.png HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/product6.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/product11.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/product12.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/product16.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/product13.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/website.svg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/product20.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/product15.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/product8.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/product17.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/product1.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/product3.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/product7.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/product14.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/product5.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/product19.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/Sin%20t%C3%ADtulo.png HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/product10.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/product9.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/product4.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:07:03] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:07:03] "GET /assets/product18.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:07:07] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:07:07] "GET /Sin%20t%C3%ADtulo.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:09:19] "GET /styles/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:11:57] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 23:11:57] "GET /styles/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 23:11:57] "GET /scripts/main.js HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:11:57] "GET /assets/website.svg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:11:57] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:11:57] "GET /assets/product8.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:11:57] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:11:57] "GET /assets/product10.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:11:57] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:11:57] "GET /assets/product13.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:11:57] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:11:57] "GET /assets/product11.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:11:57] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:11:57] "GET /assets/product12.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:11:57] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:11:57] "GET /assets/product14.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:11:57] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:11:57] "GET /assets/product15.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:11:57] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:11:57] "GET /assets/product16.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:11:57] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:11:57] "GET /assets/product17.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:11:57] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:11:57] "GET /assets/product19.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:11:57] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:11:57] "GET /assets/product20.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:11:58] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:11:58] "GET /assets/product9.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:11:58] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:11:58] "GET /assets/product18.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:11:59] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:11:59] "GET /Sin%20t%C3%ADtulo.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:16] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 23:18:16] "GET /styles/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 23:18:16] "GET /scripts/main.js HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:18:16] "GET /assets/product2.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:18:16] "GET /assets/website.svg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 23:18:16] "GET /assets/image.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:18:16] "GET /assets/product7.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:18:16] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:16] "GET /assets/product16.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:16] "GET /assets/Sin%20t%C3%ADtulo.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:18:16] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:16] "GET /assets/product12.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:16] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:16] "GET /assets/product14.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:16] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:16] "GET /assets/product13.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:17] "GET /assets/product4.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:18:17] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:17] "GET /assets/product18.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:17] "GET /assets/product3.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:18:17] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:17] "GET /assets/product9.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:17] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:17] "GET /assets/product8.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:17] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:17] "GET /assets/product17.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:17] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:17] "GET /assets/product11.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:17] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:17] "GET /assets/product20.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:17] "GET /assets/product5.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:18:17] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:17] "GET /assets/product19.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:17] "GET /assets/image%20copy.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:18:17] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:17] "GET /assets/product15.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:17] "GET /assets/product6.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:18:17] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:17] "GET /assets/product10.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:17] "GET /assets/product1.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:18:18] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:18] "GET /hero.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:40] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 23:18:41] "GET /styles/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:18:41] "GET /assets/website.svg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:18:41] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:41] "GET /assets/product15.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:41] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:41] "GET /assets/product17.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:41] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:41] "GET /assets/product8.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:41] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:41] "GET /assets/product14.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:41] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:41] "GET /assets/product16.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:41] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:41] "GET /assets/product12.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:41] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:41] "GET /assets/product13.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:41] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:41] "GET /assets/product9.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:41] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:41] "GET /assets/product10.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:41] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:41] "GET /assets/product18.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:41] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:41] "GET /assets/product11.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:41] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:41] "GET /assets/product19.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:41] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:41] "GET /assets/product20.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:18:42] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:18:42] "GET /hero.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:22:23] "GET / HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:22:23] "GET /styles/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:22:23] "GET /scripts/main.js HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:22:23] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:22:23] "GET /assets/product14.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:22:23] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:22:23] "GET /assets/product15.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:22:23] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:22:23] "GET /assets/product13.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:22:23] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:22:23] "GET /assets/product11.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:22:23] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:22:23] "GET /assets/product9.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:22:23] "GET /assets/website.svg HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 23:22:23] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:22:23] "GET /assets/product10.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:22:23] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:22:23] "GET /assets/product18.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:22:23] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:22:23] "GET /assets/product20.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:22:23] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:22:23] "GET /assets/product19.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:22:23] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:22:23] "GET /assets/product16.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:22:23] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:22:23] "GET /assets/product17.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:22:23] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:22:23] "GET /assets/product12.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:22:23] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:22:23] "GET /assets/product8.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:22:25] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:22:25] "GET /image.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:25:49] "GET /styles/style.css HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:29:32] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 23:29:33] "GET /styles/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [11/Nov/2025 23:29:33] "GET /scripts/main.js HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:29:33] "GET /assets/image.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:29:33] "GET /assets/product7.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:29:33] "GET /assets/product6.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:29:33] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:29:33] "GET /assets/product13.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:29:33] "GET /assets/product5.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:29:33] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:29:33] "GET /assets/product11.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:29:33] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:29:33] "GET /assets/product12.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:29:33] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:29:33] "GET /assets/product14.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:29:33] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:29:33] "GET /assets/product20.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:29:34] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:29:34] "GET /assets/product15.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:29:34] "GET /assets/image%20copy.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:29:34] "GET /assets/website.svg HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:29:34] "GET /assets/product1.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:29:34] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:29:34] "GET /assets/product16.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:29:34] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:29:34] "GET /assets/product9.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:29:34] "GET /assets/Sin%20t%C3%ADtulo.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:29:34] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:29:34] "GET /assets/product18.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:29:34] "GET /assets/product3.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:29:34] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:29:34] "GET /assets/product17.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:29:34] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:29:34] "GET /assets/product8.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:29:34] "GET /assets/product2.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:29:34] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:29:34] "GET /assets/product10.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:29:34] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:29:34] "GET /assets/product19.png HTTP/1.1" 404 -
+127.0.0.1 - - [11/Nov/2025 23:29:34] "GET /assets/product4.png HTTP/1.1" 304 -
+127.0.0.1 - - [11/Nov/2025 23:29:36] code 404, message File not found
+127.0.0.1 - - [11/Nov/2025 23:29:36] "GET /image.png HTTP/1.1" 404 -

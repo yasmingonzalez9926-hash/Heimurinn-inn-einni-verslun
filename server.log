@@ -1,0 +1,46 @@
+nohup: ignoring input
+127.0.0.1 - - [12/Nov/2025 11:08:19] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2025 11:08:19] code 404, message File not found
+127.0.0.1 - - [12/Nov/2025 11:08:19] "GET /favicon.ico HTTP/1.1" 404 -
+127.0.0.1 - - [12/Nov/2025 11:08:26] "GET /simple-website/ HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2025 11:08:26] "GET /simple-website/styles/style.css HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2025 11:08:26] "GET /simple-website/scripts/main.js HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2025 11:08:27] "GET /simple-website/assets/product3.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2025 11:08:27] "GET /simple-website/assets/product6.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2025 11:08:27] "GET /simple-website/assets/product4.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2025 11:08:27] "GET /simple-website/assets/product7.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2025 11:08:27] code 404, message File not found
+127.0.0.1 - - [12/Nov/2025 11:08:27] "GET /simple-website/assets/product12.png HTTP/1.1" 404 -
+127.0.0.1 - - [12/Nov/2025 11:08:27] code 404, message File not found
+127.0.0.1 - - [12/Nov/2025 11:08:27] "GET /simple-website/assets/product15.png HTTP/1.1" 404 -
+127.0.0.1 - - [12/Nov/2025 11:08:27] code 404, message File not found
+127.0.0.1 - - [12/Nov/2025 11:08:27] "GET /simple-website/assets/product13.png HTTP/1.1" 404 -
+127.0.0.1 - - [12/Nov/2025 11:08:27] code 404, message File not found
+127.0.0.1 - - [12/Nov/2025 11:08:27] "GET /simple-website/assets/product16.png HTTP/1.1" 404 -
+127.0.0.1 - - [12/Nov/2025 11:08:27] "GET /simple-website/assets/image.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2025 11:08:27] "GET /simple-website/assets/image%20copy.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2025 11:08:27] code 404, message File not found
+127.0.0.1 - - [12/Nov/2025 11:08:27] "GET /simple-website/assets/product8.png HTTP/1.1" 404 -
+127.0.0.1 - - [12/Nov/2025 11:08:27] "GET /simple-website/assets/website.svg HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2025 11:08:27] code 404, message File not found
+127.0.0.1 - - [12/Nov/2025 11:08:27] "GET /simple-website/assets/product17.png HTTP/1.1" 404 -
+127.0.0.1 - - [12/Nov/2025 11:08:27] code 404, message File not found
+127.0.0.1 - - [12/Nov/2025 11:08:27] "GET /simple-website/assets/product10.png HTTP/1.1" 404 -
+127.0.0.1 - - [12/Nov/2025 11:08:27] code 404, message File not found
+127.0.0.1 - - [12/Nov/2025 11:08:27] "GET /simple-website/assets/product19.png HTTP/1.1" 404 -
+127.0.0.1 - - [12/Nov/2025 11:08:27] "GET /simple-website/assets/product1.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2025 11:08:27] code 404, message File not found
+127.0.0.1 - - [12/Nov/2025 11:08:27] "GET /simple-website/assets/product9.png HTTP/1.1" 404 -
+127.0.0.1 - - [12/Nov/2025 11:08:27] code 404, message File not found
+127.0.0.1 - - [12/Nov/2025 11:08:27] "GET /simple-website/assets/product14.png HTTP/1.1" 404 -
+127.0.0.1 - - [12/Nov/2025 11:08:27] "GET /simple-website/assets/Sin%20t%C3%ADtulo.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2025 11:08:27] "GET /simple-website/assets/product2.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2025 11:08:28] code 404, message File not found
+127.0.0.1 - - [12/Nov/2025 11:08:28] "GET /simple-website/assets/product18.png HTTP/1.1" 404 -
+127.0.0.1 - - [12/Nov/2025 11:08:28] code 404, message File not found
+127.0.0.1 - - [12/Nov/2025 11:08:28] "GET /simple-website/assets/product11.png HTTP/1.1" 404 -
+127.0.0.1 - - [12/Nov/2025 11:08:28] "GET /simple-website/assets/product5.png HTTP/1.1" 200 -
+127.0.0.1 - - [12/Nov/2025 11:08:28] code 404, message File not found
+127.0.0.1 - - [12/Nov/2025 11:08:28] "GET /simple-website/assets/product20.png HTTP/1.1" 404 -
+127.0.0.1 - - [12/Nov/2025 11:08:28] code 404, message File not found
+127.0.0.1 - - [12/Nov/2025 11:08:28] "GET /simple-website/image.png HTTP/1.1" 404 -
