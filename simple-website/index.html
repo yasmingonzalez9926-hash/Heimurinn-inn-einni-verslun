@@ -1,18 +1,18 @@
 <!doctype html>
-<html lang="es">
+<html lang="is">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Tienda - Heimurinn</title>
+  <title>Verslun - Heimurinn</title>
   <link rel="stylesheet" href="styles/style.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container">
-      <h1 class="brand">Heimurinn — Tienda de Ropa</h1>
+  <h1 class="brand">Heimurinn — Fataverslun</h1>
       <div class="header-controls">
-        <label for="lang-select" class="visually-hidden">Idioma</label>
-        <select id="lang-select" aria-label="Seleccionar idioma">
+  <label for="lang-select" class="visually-hidden">Tungumál</label>
+  <select id="lang-select" aria-label="Velja tungumál">
           <option value="is">Íslenska</option>
           <option value="en">English</option>
           <option value="es">Español</option>
@@ -23,10 +23,10 @@
           <option value="th">ไทย</option>
           <option value="ar">العربية</option>
         </select>
-        <div class="cart"><span data-i18n="cart_label">Carrito</span>: <span id="cart-count">0</span></div>
-        <button id="edit-site" class="edit-toggle">Editar sitio</button>
-        <button id="save-site" class="edit-toggle hide">Guardar</button>
-        <button id="cancel-edit" class="edit-toggle hide">Cancelar</button>
+  <div class="cart"><span data-i18n="cart_label">Karfa</span>: <span id="cart-count">0</span></div>
+  <button id="edit-site" class="edit-toggle">Breyta síðu</button>
+  <button id="save-site" class="edit-toggle hide">Vista</button>
+  <button id="cancel-edit" class="edit-toggle hide">Hætta við</button>
       </div>
     </div>
   </header>
@@ -34,9 +34,9 @@
   <main class="container">
     <section class="hero">
       <div class="cover-content">
-        <h1>Heimurinn — Colección mundial</h1>
-        <p>Descubre ropa auténtica de todo el mundo. Explora, personaliza y compra tus piezas favoritas.</p>
-        <div><button id="cta-view">Ver colección</button></div>
+  <h1>Heimurinn — Heimssafn</h1>
+  <p>Uppgötvaðu ekta föt frá öllum heimshornum. Skoðaðu, sérsníddu og keyptu þínar uppáhalds flíkur.</p>
+  <div><button id="cta-view">Skoða safnið</button></div>
       </div>
       <!-- Inline SVG will be loaded here so it can be edited in-place -->
       <div id="svg-container" aria-label="Hero visual" role="img"></div>
@@ -44,9 +44,9 @@
     </section>
 
     <div class="controls">
-      <label for="country-filter">Filtrar por país:</label>
+      <label for="country-filter">Sía eftir landi:</label>
       <select id="country-filter">
-        <option value="all">Todos los países</option>
+        <option value="all">Öll lönd</option>
       </select>
     </div>
 
@@ -55,10 +55,10 @@
     </section>
 
     <section class="cart-panel" aria-live="polite">
-      <h3>Carrito</h3>
+      <h3>Karfa</h3>
       <ul id="cart-items"></ul>
       <div class="cart-actions">
-        <button id="clear-cart">Vaciar carrito</button>
+        <button id="clear-cart">Tæma körfu</button>
       </div>
     </section>
   </main>

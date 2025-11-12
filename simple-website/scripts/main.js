@@ -1,11 +1,11 @@
-// Datos de ejemplo para la tienda — cada producto tiene país de origen
+// Dæmi gögn fyrir verslunina — hver vara hefur upprunaland
 let products = [
-  { id: 'p1', title: 'Camiseta básica', price: 19.99, country: 'Ísland', flag: '�🇸', img: 'assets/product1.png' },
-  { id: 'p2', title: 'Sudadera con capucha', price: 49.99, country: 'Reino Unido', flag: '🇬🇧', img: 'assets/product2.png' },
-  { id: 'p3', title: 'Pantalones cargo', price: 59.99, country: 'Japón', flag: '🇯🇵', img: 'assets/product3.png' },
-  { id: 'p4', title: 'Chaqueta ligera', price: 89.99, country: 'Estados Unidos', flag: '🇺🇸', img: 'assets/product4.png' },
-  { id: 'p5', title: 'Kimono moderno', price: 79.99, country: 'Japón', flag: '🇯🇵', img: 'assets/product5.png' },
-  { id: 'p6', title: 'Parka nórdica', price: 129.99, country: 'Noruega', flag: '🇳🇴', img: 'assets/product6.png' }
+  { id: 'p1', title: 'Grunnbolur', price: 19.99, country: 'Ísland', flag: '��🇸', img: 'assets/product1.png' },
+  { id: 'p2', title: 'Hettupeysa', price: 49.99, country: 'Bretland', flag: '🇬🇧', img: 'assets/product2.png' },
+  { id: 'p3', title: 'Cargo-buxur', price: 59.99, country: 'Japan', flag: '🇯🇵', img: 'assets/product3.png' },
+  { id: 'p4', title: 'Létt úlpa', price: 89.99, country: 'Bandaríkin', flag: '🇺🇸', img: 'assets/product4.png' },
+  { id: 'p5', title: 'Nútímakimono', price: 79.99, country: 'Japan', flag: '🇯🇵', img: 'assets/product5.png' },
+  { id: 'p6', title: 'Norræn parka', price: 129.99, country: 'Noregur', flag: '🇳🇴', img: 'assets/product6.png' }
 ];
 
 // detect additional product images (product7..product20) and add them as extra products with unknown country
@@ -18,8 +18,8 @@ function detectExtraImages(){
     // try to load image to see if exists
     const img = new Image();
     img.onload = ()=>{
-      const id = 'p' + (products.length+1);
-      products.push({ id, title: `Producto ${products.length+1}`, price: 39.99, country: 'Desconocido', flag: '', img: path });
+  const id = 'p' + (products.length+1);
+  products.push({ id, title: `Vara ${products.length+1}`, price: 39.99, country: 'Óþekkt', flag: '', img: path });
       renderProducts();
       renderCart();
     };
@@ -33,8 +33,8 @@ function detectExtraImages(){
     if(products.find(p=>p.img===path)) return;
     const img = new Image();
     img.onload = ()=>{
-      const id = 'p' + (products.length+1);
-      products.push({ id, title: `Producto ${products.length+1}`, price: 39.99, country: 'Desconocido', flag: '', img: path });
+  const id = 'p' + (products.length+1);
+  products.push({ id, title: `Vara ${products.length+1}`, price: 39.99, country: 'Óþekkt', flag: '', img: path });
       renderProducts();
       renderCart();
     };
@@ -65,13 +65,13 @@ function renderProducts(){
     el.innerHTML = `
       <div class="thumb">${p.img ? `<img src="${p.img}" alt="${p.title}">` : `${p.flag} ${p.title.split(' ')[0]}`}</div>
       <h4 class="title">${p.title}</h4>
-      <div class="muted">Origen: ${p.country}</div>
+  <div class="muted">Uppruni: ${p.country}</div>
       <div class="price">${formatPrice(p.price)}</div>
       <div class="actions">
-        <button data-id="${p.id}" class="add">Añadir</button>
-        <button data-id="${p.id}" class="secondary">Ver</button>
-        <button data-id="${p.id}" class="edit-country">Editar país</button>
-        <button data-id="${p.id}" class="edit-name">Editar nombre</button>
+  <button data-id="${p.id}" class="add">Bæta við</button>
+  <button data-id="${p.id}" class="secondary">Skoða</button>
+  <button data-id="${p.id}" class="edit-country">Breyta landi</button>
+  <button data-id="${p.id}" class="edit-name">Breyta nafni</button>
       </div>
     `;
     $products.appendChild(el);
@@ -87,14 +87,14 @@ document.addEventListener('dblclick', (e)=>{
   const id = productEl.dataset.id;
   const p = products.find(x=>x.id===id);
   if(!p) return;
-  const newName = prompt('Editar nombre del producto:', p.title || '');
+  const newName = prompt('Breyta nafni vörunnar:', p.title || '');
   if(newName !== null){ p.title = newName; renderProducts(); }
 });
 
 function renderCart(){
   $cartItems.innerHTML = '';
   if(cart.length === 0){
-    $cartItems.innerHTML = '<li>Carrito vacío</li>';
+    $cartItems.innerHTML = '<li>Karfa tóm</li>';
   } else {
     cart.forEach(item => {
       const li = document.createElement('li');
@@ -133,7 +133,7 @@ document.addEventListener('click', (e)=>{
     const id = e.target.dataset.id;
     const p = products.find(x=>x.id===id);
     if(!p) return;
-    const newName = prompt('Introduce el nuevo nombre del producto:', p.title || '');
+    const newName = prompt('Sláðu inn nýtt nafn vöru:', p.title || '');
     if(newName !== null){
       p.title = newName;
       renderProducts();
@@ -160,7 +160,7 @@ function populateCountries(){
   }
   const countries = Array.from(countriesSet);
   // sort using localeCompare for nicer ordering
-  countries.sort((a,b)=> a.localeCompare(b, 'es', {sensitivity: 'base'}));
+  countries.sort((a,b)=> a.localeCompare(b, 'is', {sensitivity: 'base'}));
   countries.forEach(c=>{
     const opt = document.createElement('option');
     opt.value = c;
@@ -245,11 +245,18 @@ document.addEventListener('click', (e)=>{
     const id = e.target.dataset.id;
     const p = products.find(x=>x.id===id);
     if(!p) return;
-    const newCountry = prompt('Introduce el país de origen para este producto:', p.country || '');
+    const newCountry = prompt('Sláðu inn upprunaland fyrir þessa vöru:', p.country || '');
     if(newCountry!==null){
       p.country = newCountry;
-      // try to guess flag emoji by simple map (small set)
-      const map = { 'España':'🇪🇸','Reino Unido':'🇬🇧','Japón':'🇯🇵','Estados Unidos':'🇺🇸','Noruega':'🇳🇴','Ísland':'🇮🇸' };
+      // try to guess flag emoji by simple map (small set); include common names in multiple languages
+      const map = {
+        'España':'🇪🇸','Spánn':'🇪🇸',
+        'Reino Unido':'🇬🇧','Bretland':'🇬🇧',
+        'Japón':'🇯🇵','Japan':'🇯🇵',
+        'Estados Unidos':'🇺🇸','Bandaríkin':'🇺🇸',
+        'Noruega':'🇳🇴','Noregur':'🇳🇴',
+        'Ísland':'🇮🇸'
+      };
       p.flag = map[newCountry] || '';
       populateCountries();
       renderProducts();
@@ -266,7 +273,7 @@ translatePage();
 // It includes a simple function to display an alert when the page loads.
 
 document.addEventListener('DOMContentLoaded', function() {
-    alert('Welcome to the Simple Website!');
+  alert('Velkomin á einföldu síðuna!');
 });
 
 // --- Inline SVG editor: load SVG into the page so user can edit title, subtitle and background image ---
@@ -286,7 +293,7 @@ document.addEventListener('DOMContentLoaded', function() {
       svgContainer.innerHTML = text;
       attachDblclickEditors();
     }catch(e){
-      svgContainer.textContent = 'No se pudo cargar el SVG: ' + e;
+      svgContainer.textContent = 'Ekki tókst að hlaða SVG: ' + e;
     }
   }
 
@@ -299,7 +306,7 @@ document.addEventListener('DOMContentLoaded', function() {
       if(!el) return;
       el.style.cursor = 'text';
       el.addEventListener('dblclick', ()=>{
-        const newText = prompt('Editar texto:', el.textContent || '');
+        const newText = prompt('Breyta texta:', el.textContent || '');
         if(newText !== null) el.textContent = newText;
       });
     });
@@ -307,7 +314,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
   function showEditor(){
     const svgEl = svgContainer.querySelector('svg');
-    if(!svgEl) return alert('SVG no cargado');
+  if(!svgEl) return alert('SVG ekki hlaðið');
     // find editable elements
     const titleEl = svgEl.querySelector('#site-title');
     const subtitleEl = svgEl.querySelector('#site-subtitle');
@@ -319,21 +326,21 @@ document.addEventListener('DOMContentLoaded', function() {
     editorPanel.setAttribute('aria-hidden','false');
 
     const titleLabel = document.createElement('label');
-    titleLabel.textContent = 'Título (SVG)';
+  titleLabel.textContent = 'Titill (SVG)';
     const titleInput = document.createElement('input');
     titleInput.type = 'text';
     titleInput.value = titleEl ? titleEl.textContent : '';
     titleInput.style.width = '300px';
 
     const subLabel = document.createElement('label');
-    subLabel.textContent = 'Subtítulo (SVG)';
+  subLabel.textContent = 'Undirtitill (SVG)';
     const subInput = document.createElement('input');
     subInput.type = 'text';
     subInput.value = subtitleEl ? subtitleEl.textContent : '';
     subInput.style.width = '400px';
 
   const imgLabel = document.createElement('label');
-  imgLabel.textContent = 'Imagen de fondo';
+  imgLabel.textContent = 'Bakgrunnsmynd';
   const imgSelect = document.createElement('select');
     // populate with images that exist in the assets folder
     const candidates = [
@@ -354,7 +361,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // file input for uploading a local image to embed as data URL
     const uploadLabel = document.createElement('label');
-    uploadLabel.textContent = 'O subir imagen local (embed)';
+  uploadLabel.textContent = 'Eða hlaða upp staðbundinni mynd (embed)';
     const fileInput = document.createElement('input');
     fileInput.type = 'file';
     fileInput.accept = 'image/*';
@@ -368,7 +375,7 @@ document.addEventListener('DOMContentLoaded', function() {
         if(bgImageEl) bgImageEl.setAttribute('href', data);
         // add or select a pseudo-option to indicate embedded image
         let embeddedOpt = Array.from(imgSelect.options).find(o=>o.value === data);
-        if(!embeddedOpt){ embeddedOpt = document.createElement('option'); embeddedOpt.value = data; embeddedOpt.textContent = 'uploaded-image'; imgSelect.appendChild(embeddedOpt); }
+        if(!embeddedOpt){ embeddedOpt = document.createElement('option'); embeddedOpt.value = data; embeddedOpt.textContent = 'hlaðin-mynd'; imgSelect.appendChild(embeddedOpt); }
         embeddedOpt.selected = true;
       };
       reader.readAsDataURL(f);
@@ -422,7 +429,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
   function saveSvg(){
     const svgEl = svgContainer.querySelector('svg');
-    if(!svgEl) return alert('SVG no cargado');
+  if(!svgEl) return alert('SVG ekki hlaðið');
     // serialize and download
     const serializer = new XMLSerializer();
     let source = serializer.serializeToString(svgEl);
@@ -446,12 +453,12 @@ document.addEventListener('DOMContentLoaded', function() {
         body: JSON.stringify({ svg: source })
       }).then(r=>r.json()).then(json=>{
         if(json && json.ok){
-          alert('SVG aplicado en el repositorio en: ' + (json.path || 'simple-website/assets/website.svg'));
+          alert('SVG beitt í geymslunni: ' + (json.path || 'simple-website/assets/website.svg'));
         } else {
-          alert('SVG descargado. No se pudo aplicar automáticamente.\n\nRazon: ' + (json && json.error ? json.error : 'respuesta inesperada') + '\n\nPuedes aplicar manualmente: node tools/apply-svg.js website-edited.svg');
+          alert('SVG hlaðið niður. Ekki var hægt að beita því sjálfkrafa.\n\nÁstæðan: ' + (json && json.error ? json.error : 'óvænt svar') + '\n\nÞú getur beitt handvirkt: node tools/apply-svg.js website-edited.svg');
         }
       }).catch(err=>{
-        alert('SVG descargado. No se pudo conectar al servidor local para aplicar cambios.\n\nEjecuta en la raíz del repo para aplicar manualmente:\nnode tools/apply-svg.js website-edited.svg\n\nO para aplicar automáticamente, ejecuta en otra terminal:\nnode tools/server-save-svg.js\n\nError: ' + err);
+        alert('SVG hlaðið niður. Ekki tókst að tengjast staðbundnum þjón til að beita breytingum.\n\nKeyrðu í rót verkefnisins til að beita handvirkt:\nnode tools/apply-svg.js website-edited.svg\n\nEða til að beita sjálfvirkt, keyrðu í annarri flugstöð:\nnode tools/server-save-svg.js\n\nVilla: ' + err);
       });
     }catch(e){
       // ignore

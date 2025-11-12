@@ -36,7 +36,7 @@
   <g transform="translate(80,140)">
     <rect x="0" y="0" width="1440" height="520" rx="20" fill="url(#g)" opacity="0.9" />
     <text id="site-title" x="60" y="180" font-family="Inter, Arial, sans-serif" font-size="72" fill="#ffffff" font-weight="700">Heimurinn</text>
-    <text id="site-subtitle" x="60" y="240" font-family="Inter, Arial, sans-serif" font-size="28" fill="#ffffff" opacity="0.9">Tienda de ropa — Colección mundial</text>
+  <text id="site-subtitle" x="60" y="240" font-family="Inter, Arial, sans-serif" font-size="28" fill="#ffffff" opacity="0.9">Fataverslun — Heimssafn</text>
   </g>
 
 </svg>
